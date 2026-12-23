@@ -30,6 +30,8 @@ my-agent-skills/
 ├── CHANGELOG.md
 ├── .gitignore
 ├── skills/
+│   ├── java-backend-development/
+│   │   └── SKILL.md
 │   └── session-handoff/
 │       └── SKILL.md
 └── docs/
@@ -41,6 +43,7 @@ my-agent-skills/
 
 | 分类 | 已实现 Skill | 用途 |
 | --- | --- | --- |
+| 开发 | [java-backend-development](skills/java-backend-development/SKILL.md) | 遵守项目规范的 Java 后端开发工作流，从现有本地 Skill 原样纳入 |
 | AI 管理 | [session-handoff](skills/session-handoff/SKILL.md) | 会话交接、保存进度、跨 AI 继续任务 |
 
 CC Switch 4.0.60 支持递归发现；当前采用扁平 `skills/` 目录是为了简单。不要在仓库根目录放 SKILL.md，也不要把完整 Skill 嵌套到另一个 Skill 中：发现到父级 SKILL.md 后会停止向下扫描。不同分类仍须保持 Skill 目录名称唯一。
@@ -76,7 +79,7 @@ CC Switch 4.0.60 支持递归发现；当前采用扁平 `skills/` 目录是为�
 
 | 优先级 | 候选能力 |
 | --- | --- |
-| 第一优先级 | prompt-optimizer、java-backend-development（先确认迁移）、requirement-analysis、critical-review；session-handoff 已建立 |
+| 第一优先级 | prompt-optimizer、requirement-analysis、critical-review；session-handoff 已建立，java-backend-development 已纳入 |
 | 第二优先级 | local-service-manager、database-development、git-conflict-management、technology-selection、technical-solution |
 | 第三优先级 | tender-document、knowledge-management、deep-research、file-organizer、meeting-minutes、prd-writing |
 
