@@ -2,7 +2,7 @@
 
 统一管理、复用和持续优化跨平台 AI 工作流程。GitHub 保存个人能力资产，本地 Git 仓库是唯一编辑源，CC Switch 管理安装与分发，AI 工具执行任务。
 
-目标远程仓库：`Alina0905/my-agent-skills`，必须为 **Private**。创建和推送的实际完成情况见 [实施验证](docs/管理体系/03-实施验证.md)，不要仅凭此地址认为已建仓。
+远程仓库：[Alian0905/my-agent-skills](https://github.com/Alian0905/my-agent-skills)，已创建并核实为 **Private**。推送和分发的实际验证情况见 [实施验证](docs/管理体系/03-实施验证.md)。
 
 ## 维护链路
 
@@ -49,7 +49,7 @@ CC Switch 4.0.60 支持递归发现；当前采用扁平 `skills/` 目录是为�
 
 本次核查版本为 **CC Switch 4.0.60**。它支持 GitHub 私有 Skills 仓库，通过独立的仓库访问令牌认证，**不会自动复用 `gh auth login`**。macOS 下令牌存系统钥匙串，不提交凭证。
 
-在 CC Switch 的 Skills 仓库管理中添加 `Alina0905/my-agent-skills`，分支 `main`；先配置 `github.com` 的仓库访问令牌，再刷新发现列表，安装 `session-handoff`，按需启用目标应用。具体操作、权限建议和故障处理见 [接入与日常维护](docs/管理体系/01-接入与日常维护.md)。
+在 CC Switch 的 Skills 仓库管理中添加 `Alian0905/my-agent-skills`，分支 `main`；先配置 `github.com` 的仓库访问令牌，再刷新发现列表，安装 `session-handoff`，按需启用目标应用。具体操作、权限建议和故障处理见 [接入与日常维护](docs/管理体系/01-接入与日常维护.md)。
 
 | 应用 | 本机安装路径 | 当前 CC Switch 的分发方式 |
 | --- | --- | --- |
